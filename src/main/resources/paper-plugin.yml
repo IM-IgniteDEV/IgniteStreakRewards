@@ -1,0 +1,6 @@
+name: IgniteStreakRewards
+version: '1.0.0'
+main: com.ignitedev.igniteStreakRewards.IgniteStreakRewards
+api-version: '1.21'
+authors: [ IgniteDEV ]
+website: https://github.com/IM-IgniteDEV
