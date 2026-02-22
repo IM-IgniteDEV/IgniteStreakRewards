@@ -30,7 +30,7 @@ accounts created.
 
 ## Commands:
 
-- `/daily` — Open daily menu
+- `/daily` - Open daily menu
   **Permission:** `ignitestreakrewards.daily`
 
 ## Preview:
@@ -191,9 +191,9 @@ accounts created.
 
 IgniteLeveling exposes several events you can listen to in your plugin:
 
-- `LoginStreakEvent` — fired when a player login and their streak is updated
-- `TimeSpentEvent` — fired when a player spends time on the server
-- `UniqueJoinEvent` — fired when a player joins the server for the first time
+- `LoginStreakEvent` - fired when a player login and their streak is updated
+- `TimeSpentEvent` - fired when a player spends time on the server
+- `UniqueJoinEvent` - fired when a player joins the server for the first time
 
 ---
 
