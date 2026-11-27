@@ -1,5 +1,7 @@
 # IgniteStreakRewards
 
+More Paper and Folia plugins from Ignited Studios: https://ignitedstudios.dev/plugins
+
 Daily Streak Rewards allows you to create rewards which players can grab every day and collect streak for better
 rewards, it also allows you to create rewards for played time on server as well as reward for specific amount of
 accounts created.
